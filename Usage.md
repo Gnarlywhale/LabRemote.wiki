@@ -1,0 +1,1 @@
+Ensure all relevant LSL streams are showing up in the left hand stream list.
