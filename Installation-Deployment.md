@@ -1,0 +1,1 @@
+Lab Remote only supports Windows 10.
