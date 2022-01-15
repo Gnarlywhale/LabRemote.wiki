@@ -1,0 +1,1 @@
+This guide will cover how to make changes (bug fixes + more API integrations) to Lab Remote and compile using Visual Studio.
