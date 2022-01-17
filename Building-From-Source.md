@@ -1,1 +1,1 @@
-This guide will cover how to make changes (bug fixes + more API integrations) to Lab Remote and compile using Visual Studio.
+This guide will cover how to make changes (bug fixes + more API integrations) to Lab Remote and compile using Visual Studio. If you don't have any changes to implement, it is highly recommended to download the latest pre-compiled version from the [Releases page](https://github.com/Gnarlywhale/LabRemote/releases).
