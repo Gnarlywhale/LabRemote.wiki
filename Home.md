@@ -4,4 +4,4 @@ Lab Remote is a wrapper for Lab Streaming Layer's Lab Recorder CLI application, 
 
 Head over to the Installation page for how to get set up, and the Usage page for instructions on how to run trials.
 
-LabRemote was written by [Riley Dawson](http://rileydawson.com/) while at the [BLINC Lab](https://blinclab.ca/).
+LabRemote was written by [Riley Dawson](http://rileydawson.com/) for facilitating research at the [BLINC Lab](https://blinclab.ca/).
