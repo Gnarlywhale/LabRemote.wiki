@@ -1,7 +1,5 @@
-Welcome to the LabRemote wiki!
+Lab Remote is a wrapper for [Lab Streaming Layer](https://github.com/sccn/labstreaminglayer)'s Lab Recorder CLI application, with added support for setting take names and triggering recording for Motive Optitrack and Vicon Nexus. It also has some added functionality for optionally playing a noise indicating recording has begun, as well as the ability to manually trigger events that are synchronized in your resulting trial file. If you are new to LSL, it's best to check out their [documentation](https://labstreaminglayer.readthedocs.io/info/getting_started.html) and validate your LSL setup using their [Lab Recorder app](https://github.com/labstreaminglayer/App-LabRecorder/tree/673de0514a9d06c0e80aa97a60f47c5923252c8a) prior to using Lab Remote.
 
-Lab Remote is a wrapper for Lab Streaming Layer's Lab Recorder CLI application, with added support for setting take names and triggering recording for Motive Optitrack and Vicon Nexus. It also has some added functionality for optionally playing a noise indicating recording has begun, as well as the ability to manually trigger events that are synchronized in your resulting trial file.
-
-Head over to the Installation page for how to get set up, and the Usage page for instructions on how to run trials.
+Head over to the [Installation page](https://github.com/Gnarlywhale/LabRemote/wiki/Installation) for how to get set up, and the [Usage page](https://github.com/Gnarlywhale/LabRemote/wiki/Usage) for instructions on how to run trials.
 
 LabRemote was written by [Riley Dawson](http://rileydawson.com/) for facilitating research at the [BLINC Lab](https://blinclab.ca/).
