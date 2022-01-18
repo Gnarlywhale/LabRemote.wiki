@@ -2,4 +2,4 @@ Lab Remote is a wrapper for [Lab Streaming Layer](https://github.com/sccn/labstr
 
 Head over to the [Installation page](https://github.com/Gnarlywhale/LabRemote/wiki/Installation) for how to get set up, and the [Usage page](https://github.com/Gnarlywhale/LabRemote/wiki/Usage) for instructions on how to run trials.
 
-LabRemote was written by [Riley Dawson](http://rileydawson.com/) for facilitating research at the [BLINC Lab](https://blinclab.ca/).
+LabRemote was written by [Riley Dawson](http://rileydawson.com/) for facilitating research at the [BLINC Lab](https://blinclab.ca/) and [ACELab](https://www.ksr.ualberta.ca/acelab/).
