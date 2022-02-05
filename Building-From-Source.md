@@ -10,4 +10,4 @@ The python script is set up to print status strings to stdout, which is then rea
 
 Once you've completed your changes to `GaMATrialStatus.py`, run `pyinstaller --onefile GaMATrialStatus.py` from the command line. The complete executable can then be found in the `dist` directory. Move this executable to the root folder for Lab Remote.
 
-To ensure it works, put `
+To ensure it works, run `GaMATrialStatus.exe test.xdf` from the command line, and you should see your expected status message.
